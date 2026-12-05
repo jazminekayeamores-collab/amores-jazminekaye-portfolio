@@ -1,0 +1,143 @@
+{
+  "personalInfo": {
+    "name": "Jazmine Kaye Amores",
+    "role": "BS Information Technology Student",
+    "tagline": "Where Curiosity Meets Technology",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Jazmine Kaye Amores",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "email": "jazminekayeamores@gmail.com",
+    "about": [
+      "Hi, I'm Jaz. I'm a third-year Information Technology student at Caraga State University who enjoys exploring technology, learning new skills, and finding ways to solve problems through innovation.",
+      "I became interested in IT because I was curious about how websites, applications, and computer systems work. I wanted to understand how technology can turn creative ideas into something useful.",
+      "I have worked on several academic and personal projects, including websites, database systems, programming applications, and interactive web designs. These experiences have helped me build my technical skills and my problem-solving abilities."
+    ],
+    "interests": [
+      "Web Development",
+      "Programming",
+      "UI/UX Design",
+      "Database Management",
+      "Emerging Technologies"
+    ],
+    "goals": "My goal is to become a skilled IT professional, gain real-world experience, and keep learning new technologies while creating meaningful digital solutions."
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/jazminekayeamores-collab"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jazmine-kaye-amores-2b2566454/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1dKSgoWtEc/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Figma"
+      ]
+    },
+    {
+      "category": "Backend and Data",
+      "items": [
+        "SQL",
+        "Python",
+        "Node.js"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git and GitHub",
+        "VS Code",
+        "Canva"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "Third-year student, 2026",
+      "description": "Coursework includes computer vision, advanced database management systems, and full-stack web development, with hands-on class projects in Python, PostgreSQL, and JavaScript."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Face-Based Attendance System",
+      "description": "A class exercise that detects and recognizes faces with OpenCV to record attendance automatically.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the face-based attendance system recognizing a student and marking her present",
+      "technologies": [
+        "Python",
+        "OpenCV"
+      ],
+      "link": "https://github.com/jazminekayeamore/face-attendance-opencv"
+    },
+    {
+      "title": "Farm Assist",
+      "description": "A frontend prototype for monitoring community farm assistance and subsidies, designed in Figma and documented for class.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Farm Assist login screen with a green farm landscape and a Welcome back sign-in form",
+      "technologies": [
+        "Figma",
+        "UI Design"
+      ],
+      "link": "https://www.figma.com/design/MzEWajro4ybJfbyNCjOHzC/Community-Farm-Assistance-and-Subsidy-Monitoring-System---Frontend-Screens?node-id=26-2&t=G2cC2asDtDlUkwBI-1"
+    },
+    {
+      "title": "Club Jersey Design",
+      "description": "A minimalist red, black, and white jersey design for a university club, made with the club logos.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Four taekwondo club jersey designs in red, black, and white, front and back views",
+      "technologies": [
+        "Figma",
+        "Graphic Design"
+      ],
+      "link": "images/club-jersey-board.jpg",
+      "gallery": [
+        {
+          "src": "images/jersey-design-1.jpg",
+          "alt": "Design 1: maroon jersey with black collar, white taekwondo kicker graphic, front and back views",
+          "caption": "Design #1"
+        },
+        {
+          "src": "images/jersey-design-2.jpg",
+          "alt": "Design 2: black jersey with a red brush stroke and kicker graphic, front and back views",
+          "caption": "Design #2"
+        },
+        {
+          "src": "images/jersey-design-3.jpg",
+          "alt": "Design 3: white jersey with black collar and ink-style kicker silhouette, front and back views",
+          "caption": "Design #3"
+        },
+        {
+          "src": "images/jersey-design-4.jpg",
+          "alt": "Design 4: black and red raglan jersey with flame-style pattern, front and back views",
+          "caption": "Design #4"
+        }
+      ]
+    },
+    {
+      "title": "Home Energy Tracker",
+      "description": "A desktop app that logs household appliances and their daily kWh in a SQLite database, projects the monthly electric bill in pesos against a budget cap, and suggests ways to save.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Energy Tracker Pro desktop app showing daily and monthly toggle, 0.00 kWh usage, zero cost, Smart Analytics panel, and Delete Selected and Add More Devices buttons",
+      "technologies": [
+        "Java",
+        "JavaFX",
+        "SQLite"
+      ],
+      "link": "https://github.com/jazminekayeamores-collab/home_energy_tracker"
+    }
+  ]
+}

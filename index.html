@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jazmine Kaye Amores | Portfolio</title>
+  <meta name="description" content="Portfolio of Jazmine Kaye Amores, BS Information Technology student: skills, projects, education, and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lora:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" id="brand">Jazmine Kaye Amores</a>
+    <button class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <p id="status" class="status" role="status">Loading portfolio…</p>
+
+  <main id="main" hidden>
+    <section id="home" class="hero" aria-labelledby="hero-name"></section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div id="about-content" class="about"></div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div id="skills-list" class="grid"></div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div id="project-filters" class="filters" role="group" aria-label="Filter projects by technology"></div>
+      <div id="projects-list" class="grid projects"></div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div id="education-list" class="timeline"></div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <ul id="contact-list" class="contact"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p id="footer-text"></p></footer>
+  <dialog id="gallery" class="gallery" aria-label="Project gallery">
+    <figure>
+      <img id="gallery-img" src="" alt="">
+      <figcaption id="gallery-cap"></figcaption>
+    </figure>
+    <div class="gallery-bar">
+      <button type="button" class="icon-btn" id="gallery-prev">Previous</button>
+      <button type="button" class="icon-btn" id="gallery-next">Next</button>
+      <button type="button" class="icon-btn" id="gallery-close">Close</button>
+    </div>
+  </dialog>
+  <button class="icon-btn to-top" id="to-top" hidden aria-label="Back to top">Top</button>
+</body>
+</html>
